@@ -92,13 +92,15 @@
   },
   "enabledPlugins": {
     "claude-mem@thedotmack": true,
-    "understand-anything@understand-anything": false,
-    "superpowers@superpowers-marketplace": false,
-    "claude-hud@claude-hud": false,
-    "mattpocock-skills@mattpocock": false,
-    "ecc@ecc": false,
-    "i-have-adhd@i-have-adhd": false,
     "context-mode@context-mode": true,
-    "drawio@drawio": false
+    "pyright-lsp@anthropic-plugin-directory": true,
+    "typescript-lsp@anthropic-plugin-directory": true,
+    "ecc@ecc": false,
+    "drawio@drawio": false,
+    "claude-hud@claude-hud": false,
+    "i-have-adhd@i-have-adhd": false,
+    "mattpocock-skills@mattpocock": false,
+    "superpowers@superpowers-marketplace": false,
+    "understand-anything@understand-anything": false
   }
 }
